@@ -3,7 +3,7 @@ import axios from "axios";
 import "./App.css";
  
 // const API = "https://jwt-student-app.onrender.com/api";
-const API = "http://localhost:5000/api";
+const API = https://jwt-studentapp-2.onrender.com/api
  
 function App() {
     const [username, setUsername] = useState("");
@@ -17,6 +17,10 @@ function App() {
     const [message, setMessage] = useState("");
  
     // Login and receive the JWT from Express
+    /**
+     * Handles the login process asynchronously
+     * @param {Event} e - The form submission event
+     */
     const handleLogin = async (e) => {
         e.preventDefault();
  
